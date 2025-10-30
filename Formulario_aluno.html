@@ -10,7 +10,7 @@
 <body>
    <section class="container">
     <div class="img"></div>
-
+    <div class="login">
         <h1>Cadastro do aluno</h1>
         <form action="" method="">
 
@@ -24,24 +24,26 @@
 
             <input type="telefone" name="telefone" id="telefone" placeholder="Telefone">
 
-            <input type="radio" name="genero" id="Masculino" value="Masc">
-            <label for="Masculino">Masculino</label> 
-            <input type="radio" name="genero" id="Feminino"  value="Fem"> 
-            <label for="Feminino">Feminino</label>
-
-            <select name="Estado" id="Estado">
-                <option value="" disabled selected>Selecione seu Estado</option>
-                <option value="SP">São Paulo</option>
-                <option value="RJ">Rio de Janeiro</option>
-                <option value="MG">Minas Gerais</option>
-                <option value="RS">Rio Grande do Sul</option>
-                <option value="PR">Paraná</option>
-                <option value="BA">Bahia</option>
-              </select>
+            <div class="options">
+                <input type="radio" name="genero" id="Masculino" value="Masc">
+                <label for="Masculino">Masculino</label> 
+                <input type="radio" name="genero" id="Feminino"  value="Fem"> 
+                <label for="Feminino">Feminino</label>
+    
+                <select name="Estado" id="Estado">
+                    <option value="" disabled selected>Selecione seu Estado</option>
+                    <option value="SP">São Paulo</option>
+                    <option value="RJ">Rio de Janeiro</option>
+                    <option value="MG">Minas Gerais</option>
+                    <option value="RS">Rio Grande do Sul</option>
+                    <option value="PR">Paraná</option>
+                    <option value="BA">Bahia</option>
+                </select>
+            </div>           
 
               <button type="submit">Cadastrar</button>
         </form>
     </div>
-     
+   </section>
 </body>
 </html>
